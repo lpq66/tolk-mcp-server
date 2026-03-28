@@ -1,0 +1,11 @@
+[project]
+name = "tolk-mcp-server"
+version = "1.0.0"
+description = "MCP server for the TON Tolk compiler"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.0.0"]
+
+[project.scripts]
+tolk-mcp-server = "server:main"
